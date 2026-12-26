@@ -83,7 +83,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/endorlabs/ai-plugins.git",
-        "sha": "2de00883bd2be8b8578b46ab09baf2c8731376de"
+        "sha": "86ef52d3b08c7f62c3db9efbba59f7d4e45d3994"
       },
       "homepage": "https://www.endorlabs.com"
     },
