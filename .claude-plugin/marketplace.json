@@ -755,7 +755,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/cap-js/mcp-server.git",
-        "sha": "52ca3304342db99c27a3f2a0cd765af42980b955"
+        "sha": "789c2f68a176eb9a7cace76ed8f10523643d7e2b"
       },
       "homepage": "https://cap.cloud.sap/"
     },
