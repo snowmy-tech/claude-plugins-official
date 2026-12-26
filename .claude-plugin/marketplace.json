@@ -1226,7 +1226,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/astronomer/agents.git",
-        "sha": "35b9610bb2710c37ca11326c4cbf7818b6725fec"
+        "sha": "30333d303393aa08f6b251c71998374ad5c61576"
       },
       "homepage": "https://github.com/astronomer/agents"
     },
