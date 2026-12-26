@@ -392,7 +392,7 @@
         "url": "https://github.com/aws/agent-toolkit-for-aws.git",
         "path": "plugins/aws-agents-for-devsecops",
         "ref": "main",
-        "sha": "7bde20faede49dd5764c02b54f5e306849f7e3ca"
+        "sha": "554ab0a7d67c5f12181c09873c1cf19afa3b270a"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
     },
