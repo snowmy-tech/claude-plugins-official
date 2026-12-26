@@ -421,7 +421,7 @@
         "url": "https://github.com/aws/agent-toolkit-for-aws.git",
         "path": "plugins/aws-core",
         "ref": "main",
-        "sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd"
+        "sha": "554ab0a7d67c5f12181c09873c1cf19afa3b270a"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
     },
