@@ -2275,7 +2275,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mapbox/mapbox-agent-skills.git",
-        "sha": "f71cd72b8d8937b06db440538bd65559eb792c49"
+        "sha": "e0cc1e11dcfa503235cb3b543993e06c98870fa1"
       },
       "homepage": "https://www.mapbox.com"
     },
