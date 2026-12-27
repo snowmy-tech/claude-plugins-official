@@ -1494,7 +1494,7 @@
         "url": "https://github.com/expo/skills.git",
         "path": "plugins/expo",
         "ref": "main",
-        "sha": "d4f484024fec15196bfd3c272e953e3f983972cf"
+        "sha": "759923e0f388dbdab41d014a47fbf87a74bf6621"
       },
       "homepage": "https://github.com/expo/skills/blob/main/plugins/expo/README.md"
     },
