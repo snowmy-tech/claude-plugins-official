@@ -2406,7 +2406,7 @@
         "url": "https://github.com/awslabs/startups.git",
         "path": "migrate/plugins/migration-to-aws",
         "ref": "main",
-        "sha": "ec681ba5d49b039dbf1ef9d87d3304205b824f3d"
+        "sha": "4f0b570562266f4c23e0111643f0f07391ad3535"
       },
       "homepage": "https://github.com/awslabs/startups"
     },
