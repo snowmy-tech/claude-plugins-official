@@ -2390,7 +2390,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/MicrosoftDocs/mcp.git",
-        "sha": "f0a9478a954c9b3a7c6525a5183466902ca60731"
+        "sha": "866ce7dc865ce2097309b0e400c8b83502674d5f"
       },
       "homepage": "https://github.com/microsoftdocs/mcp"
     },
