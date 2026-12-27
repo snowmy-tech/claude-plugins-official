@@ -1850,7 +1850,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/hunter-io/claude-plugin.git",
-        "sha": "44f0f5689d2d5cc2de2470550225a16447cb9a80"
+        "sha": "dd0558eabdb8e1a6f4ecb02f8bf2aa8db2e3136c"
       },
       "homepage": "https://hunter.io"
     },
