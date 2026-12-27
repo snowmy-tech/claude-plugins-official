@@ -1560,7 +1560,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/firecrawl/firecrawl-claude-plugin.git",
-        "sha": "3e1fb0c319d71b067906b8b602208dded3932cdb"
+        "sha": "1378a50024342aadee5ff542e1bb09156bcccffb"
       },
       "homepage": "https://github.com/firecrawl/firecrawl-claude-plugin.git"
     },
