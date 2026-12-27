@@ -1980,7 +1980,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jfrog/claude-plugin.git",
-        "sha": "9b1f8f6c883522a87502e5155abd593a8befe3c5"
+        "sha": "054c94933d3cd466d86b2363631c38a568e60fe3"
       },
       "homepage": "https://jfrog.com"
     },
