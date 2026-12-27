@@ -2519,7 +2519,7 @@
         "url": "https://github.com/neondatabase/agent-skills.git",
         "path": "plugins/neon-postgres",
         "ref": "main",
-        "sha": "a41ede6bd5f3d90b7dfd963283675d386558bee7"
+        "sha": "5f2ade383126f871c904c69c166b07026709302a"
       },
       "homepage": "https://github.com/neondatabase/agent-skills/tree/main/plugins/neon-postgres"
     },
