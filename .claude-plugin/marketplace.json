@@ -2379,7 +2379,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mergifyio/mergify-cli.git",
-        "sha": "6307ed10e8628c6fefe408e398ea48af16c94cfd"
+        "sha": "29330a69fc837bcbcda011ddff7bf6cc49852789"
       },
       "homepage": "https://mergify.com"
     },
