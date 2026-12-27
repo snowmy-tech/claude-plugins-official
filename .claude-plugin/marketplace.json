@@ -2477,7 +2477,7 @@
         "url": "https://github.com/mondaycom/mcp.git",
         "path": "plugins/monday-crm",
         "ref": "master",
-        "sha": "1261f96cd447d814107ef3496341502c9486d53d"
+        "sha": "85b14f6b740b718d46ac97bd7cf46e4f1f7a79a4"
       },
       "homepage": "https://monday.com"
     },
