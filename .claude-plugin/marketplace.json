@@ -2745,7 +2745,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/PagerDuty/claude-code-plugins.git",
-        "sha": "761cba75bd50fd561405c3b173ecf36084432089"
+        "sha": "ee285be880854520bbbe55e34e86b903f6554ed7"
       },
       "homepage": "https://github.com/PagerDuty/claude-code-plugins"
     },
