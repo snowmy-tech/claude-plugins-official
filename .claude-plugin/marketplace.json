@@ -2920,7 +2920,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/PostHog/ai-plugin.git",
-        "sha": "e0fbf5e742fb4242c4ea509b395b2e343642f0b7"
+        "sha": "11ab6d6fa2357fc8cec2d362d9695623916ca3fc"
       },
       "homepage": "https://posthog.com/docs/model-context-protocol"
     },
