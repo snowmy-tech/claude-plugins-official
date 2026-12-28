@@ -3231,7 +3231,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/rilldata/agent-skills.git",
-        "sha": "adfce5762be435c026f4731f72e388520cb133cc"
+        "sha": "de6a4d0e3cbd45e1cd1ef3084df69fccab9f38e3"
       },
       "homepage": "https://docs.rilldata.com/developers/build/ai-configuration"
     },
