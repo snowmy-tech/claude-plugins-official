@@ -3383,7 +3383,7 @@
         "url": "https://github.com/SAP/open-ux-tools.git",
         "path": "plugins-coding-agents/fiori",
         "ref": "main",
-        "sha": "08afc41ddb24c1be3142c4fe609971c7f3501ca1"
+        "sha": "4eb14bcb9cb80067463a8f3ae9c326124bacecbc"
       },
       "homepage": "https://github.com/SAP/open-ux-tools/tree/main/plugins-coding-agents/fiori"
     },
