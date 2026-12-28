@@ -4172,7 +4172,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/wix/skills.git",
-        "sha": "e2bc48ebb04d355aaa413cfdd55574ed6d0df969"
+        "sha": "0add1773788a524697571d772018cc9a7355f8bb"
       },
       "homepage": "https://dev.wix.com/docs/wix-cli/guides/development/about-wix-skills"
     },
