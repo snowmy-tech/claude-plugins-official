@@ -3695,7 +3695,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/spotify/ads-claude-plugin.git",
-        "sha": "532b47af3d2eb10708b38733d07a5b1433c17e82"
+        "sha": "0b9c44a126c978aa468ba1558a77312b4418b64f"
       },
       "homepage": "https://github.com/spotify/ads-claude-plugin"
     },
