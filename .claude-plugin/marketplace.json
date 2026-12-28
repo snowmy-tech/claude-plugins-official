@@ -4119,7 +4119,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/vercel/vercel-plugin.git",
-        "sha": "50af4780eed8b2f69bc2290d20c670744f1e739c"
+        "sha": "9c81e16e4b939cef98382e4aaedda17178383dee"
       },
       "homepage": "https://github.com/vercel/vercel-plugin"
     },
