@@ -3140,7 +3140,7 @@
         "source": "url",
         "url": "https://github.com/RevenueCat/rc-claude-code-plugin.git",
         "path": "revenuecat",
-        "sha": "ccfc038185ec457b2ac9077f3bbf1ba947a44dbb"
+        "sha": "1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3"
       },
       "homepage": "https://www.revenuecat.com"
     },
