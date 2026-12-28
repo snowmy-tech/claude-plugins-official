@@ -3470,7 +3470,7 @@
         "source": "git-subdir",
         "url": "https://github.com/semgrep/mcp-marketplace.git",
         "path": "plugin",
-        "sha": "b58f407c6ac0f5fe47dee8301602f2e290a8ecfb"
+        "sha": "ddfd6025392fceee97a0bb6154a3eed86776fa70"
       },
       "homepage": "https://github.com/semgrep/mcp-marketplace.git"
     },
