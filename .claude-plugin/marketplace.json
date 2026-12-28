@@ -3177,7 +3177,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Digital-Process-Tools/claude-remember.git",
-        "sha": "ccd45061ee4b0dcf0a8245ca1d344ab61d4e110b"
+        "sha": "af4abda556fbdc0b9224542fa3ac4a151fb1187d"
       },
       "homepage": "https://github.com/Digital-Process-Tools/claude-remember"
     },
