@@ -4308,7 +4308,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zscaler/zscaler-mcp-server.git",
-        "sha": "6340cd24087a5681bc9ca2ba1c477748fbcc7bcb"
+        "sha": "c7586424a11efcb770f6aea95eb39f4016a7fb8b"
       },
       "homepage": "https://github.com/zscaler/zscaler-mcp-server"
     },
